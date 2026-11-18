@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /contact/thanks/
+Sitemap: https://3ksystems.co.jp/sitemap.xml

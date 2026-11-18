@@ -1,0 +1,18 @@
+<svg width="1440" height="608" viewBox="0 0 1440 608" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <mask id="mask0" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="552">
+    <rect width="1440" height="552" fill="black"/>
+  </mask>
+  <g mask="url(#mask0)">
+    <path
+	  d="
+	    M0 30
+	    C280 80 500 320 760 280
+	    C1020 240 1220 420 1440 520
+	  "
+	  stroke="#ffd86d"
+	  stroke-width="30"
+	  fill="none"
+	/>
+  </g>
+</svg>
+

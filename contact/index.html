@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="株式会社サンケーシステムズ" />
+    <meta
+      property="og:image"
+      content="https://3ksystems.co.jp/images/ogp.png"
+    />
+
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta
+      name="twitter:image"
+      content="https://3ksystems.co.jp/images/ogp.png"
+    />
+    <meta name="theme-color" content="#6a5cff" />
+    <title>Contact | 株式会社サンケーシステムズ</title>
+    <meta
+      name="description"
+      content="システム開発、インフラ構築、採用に関するお問い合わせはこちらから。"
+    />
+    <link rel="canonical" href="https://3ksystems.co.jp/contact/" />
+
+    <meta property="og:title" content="Contact | 株式会社サンケーシステムズ" />
+    <meta property="og:description" content="お気軽にお問い合わせください。" />
+
+    <link rel="stylesheet" href="/css/style-common.css" />
+    <link rel="stylesheet" href="/css/contact.css" />
+    <link rel="icon" href="/images/3kicon-32x32.png" type="image/png" />
+    <link
+      rel="apple-touch-icon"
+      href="/images/3kicon-180x180.png"
+      type="image/png"
+    />
+
+    <script src="/js/include.js"></script>
+  </head>
+
+  <body>
+    <div id="header"></div>
+    <script>
+      includeHTML("#header", "/common/header.html");
+    </script>
+
+    <section id="contact-form">
+      <div class="strength-bg">
+        <img src="/images/line06.svg" alt="" />
+        <img src="/images/line12.svg" alt="" />
+      </div>
+
+      <div class="inner">
+        <div class="contact-header fadeup">
+          <span class="section-en">Contact</span>
+          <h1>お問い合わせ</h1>
+        </div>
+
+        <div class="card-base contact-card fadeup">
+          <div class="contact-intro">
+            <p>お問い合わせはこちらのフォームまで。</p>
+
+            <p>
+              送信の際は下記の個人情報の取扱いについてに
+              同意していただける方のみ、送信ボタンを押してください。
+            </p>
+
+            <p>確認後、こちらからご連絡いたします。</p>
+          </div>
+
+          <form id="contactForm" class="contact-form">
+            <input
+              type="hidden"
+              name="access_key"
+              value="c1cb867e-1bd6-41ec-a863-6705c0f7789f"
+            />
+
+            <input
+              type="hidden"
+              name="from_name"
+              value="3K Systems 公式サイトからのお問い合わせ"
+            />
+
+            <input type="checkbox" name="botcheck" style="display: none" />
+
+            <div class="form-group">
+              <label>
+                お問い合わせ種別
+                <span class="required">必須</span>
+              </label>
+
+              <div class="radio-group">
+                <label class="radio-wrap">
+                  <input
+                    type="radio"
+                    name="contact_type"
+                    value="採用・応募"
+                    required
+                  />
+                  <span>採用・応募</span>
+                </label>
+
+                <label class="radio-wrap">
+                  <input
+                    type="radio"
+                    name="contact_type"
+                    value="SES事業のご協業"
+                    required
+                  />
+                  <span>SES事業のご協業</span>
+                </label>
+
+                <label class="radio-wrap">
+                  <input
+                    type="radio"
+                    name="contact_type"
+                    value="その他ご相談"
+                    required
+                  />
+                  <span>その他ご相談</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="name">
+                お名前
+                <span class="required">必須</span>
+              </label>
+
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="例：山田 太郎"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">
+                メールアドレス
+                <span class="required">必須</span>
+              </label>
+
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="例：abcd@example.jp"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="tel"> お電話番号（任意） </label>
+
+              <input
+                type="tel"
+                id="tel"
+                name="tel"
+                placeholder="例：090-1234-5678"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject"> 題名（任意） </label>
+
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="例：正社員の応募について"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">
+                お問い合わせ内容
+                <span class="required">必須</span>
+              </label>
+
+              <textarea
+                id="message"
+                name="message"
+                rows="8"
+                placeholder="お問い合わせ内容をご入力ください。"
+                required
+              ></textarea>
+            </div>
+
+            <div class="privacy-agree">
+              <label class="checkbox-wrap">
+                <input
+                  type="checkbox"
+                  name="privacycheck"
+                  value="同意済み"
+                  required
+                />
+
+                <span>
+                  <a href="/privacy/" target="_blank">
+                    個人情報の取扱いについて
+                  </a>
+                  に同意の上送信します。
+                </span>
+              </label>
+            </div>
+
+            <div class="common-buttons contact-button">
+              <button type="submit" id="submitBtn" class="btn">送信する</button>
+            </div>
+
+            <p
+              id="formError"
+              style="
+                display: none;
+                color: #d93025;
+                text-align: center;
+                margin-top: 16px;
+                font-weight: 700;
+              "
+            ></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div id="footer"></div>
+    <script>
+      includeHTML("#footer", "/common/footer.html");
+    </script>
+
+    <script src="/js/header.js"></script>
+    <script src="/js/animation.js"></script>
+    <script src="/js/contact.js"></script>
+  </body>
+</html>

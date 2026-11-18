@@ -1,0 +1,195 @@
+/* ============================
+   Policy
+============================ */
+
+#policy {
+    padding: 50px 0;
+}
+
+#policy section:not([id]) {
+    padding: 50px 0;
+    margin-bottom: 0;
+}
+
+.policy-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.policy-header h1 {
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.policy-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.policy-content>p {
+    line-height: 2;
+    margin-bottom: 40px;
+}
+
+.policy-content section {
+    margin-bottom: 40px;
+}
+
+.policy-content section:last-of-type {
+    margin-bottom: 0;
+}
+
+.policy-content h2 {
+    font-size: 22px;
+    margin-bottom: 16px;
+    color: #222;
+}
+
+.policy-content p {
+    line-height: 2;
+    color: #555;
+}
+
+.policy-content ul {
+    margin: 16px 0;
+    padding-left: 24px;
+}
+
+.policy-content li {
+    line-height: 2;
+    color: #555;
+}
+
+.policy-contact {
+    margin-top: 20px;
+}
+
+.policy-date {
+    margin-top: 50px;
+    padding-top: 24px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.policy-date p {
+    margin-bottom: 8px;
+    color: #666;
+}
+
+.policy-sign {
+    margin-top: 50px;
+    text-align: right;
+}
+
+.policy-sign p {
+    margin: 0;
+    line-height: 1.8;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.policy-date {
+    margin-top: 24px;
+    text-align: right;
+    padding-top: 24px;
+    border-top: 1px solid #e5e5e5;
+}
+
+/* ============================
+   SP
+============================ */
+
+@media (max-width:768px) {
+
+    #policy {
+        padding: 30px 0;
+    }
+
+    #policy section:not([id]) {
+        padding: 30px 0;
+    }
+
+    .policy-header {
+        margin-bottom: 32px;
+    }
+
+    .policy-content {
+        padding: 24px;
+    }
+
+    .policy-content>p {
+        margin-bottom: 30px;
+    }
+
+    .policy-content section {
+        margin-bottom: 30px;
+    }
+
+    .policy-content h2 {
+        font-size: 20px;
+        line-height: 1.5;
+    }
+
+    .policy-date {
+        margin-top: 32px;
+    }
+
+}
+
+/* ============================
+   Sitemap
+============================ */
+
+#sitemap {
+    padding: 50px 0;
+}
+
+.sitemap-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.sitemap-card {
+    padding: 32px;
+}
+
+.sitemap-buttons {
+    margin-top: 30px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.sitemap-buttons .btn {
+    width: 100%;
+    max-width: none;
+    font-size: 14px;
+    padding: 14px 20px;
+}
+
+
+@media (max-width:768px) {
+
+    #sitemap {
+        padding: 30px 0;
+    }
+
+    .sitemap-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .sitemap-card {
+        padding: 24px;
+    }
+
+    .sitemap-buttons {
+        align-items: center;
+    }
+
+    .sitemap-buttons .btn {
+        max-width: 320px;
+    }
+
+}

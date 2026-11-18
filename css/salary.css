@@ -1,0 +1,546 @@
+/* =========================================
+Salary Common
+========================================= */
+#salary-intro,
+#salary-unit,
+#salary-number,
+#salary-simulator,
+#salary-case,
+#salary-entry {
+  padding: 50px 0;
+
+}
+
+.salary-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #222;
+  margin: 0;
+
+}
+
+
+@media (max-width:768px) {
+
+  #salary-intro,
+  #salary-unit,
+  #salary-number,
+  #salary-simulator,
+  #salary-case,
+  #salary-entry {
+    padding: 30px 0;
+
+  }
+
+}
+
+/* =========================================
+Salary Intro
+========================================= */
+.salary-intro-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.salary-intro-header h1 {
+  font-size: 32px;
+  margin: 0 0 12px;
+  line-height: 1.2;
+}
+
+.salary-intro-header p {
+  line-height: 2;
+  color: #555;
+}
+
+.salary-hero-card {
+  display: grid;
+  grid-template-columns:1fr 1fr;
+  gap: 60px;
+  align-items: center;
+
+}
+
+.salary-hero-content h2 {
+  font-size: 42px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.salary-hero-content p {
+  line-height: 2;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.salary-hero-content ul {
+  color:#555;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px 30px;
+  list-style: none;
+  padding: 0;
+  margin-top: 30px;
+}
+
+.salary-hero-content li::before {
+  content: "■";
+  color: #6a5cff;
+  margin-right: 10px;
+}
+
+.salary-hero-image img {
+  width: 100%;
+  display: block;
+  border-radius: 24px;
+  object-fit: cover;
+}
+
+.section-en {
+  display: block;
+
+  margin-bottom: 16px;
+
+  color: #6a5cff;
+
+  letter-spacing: .15em;
+
+  font-size: 14px;
+}
+
+@media (max-width:768px) {
+
+  .salary-intro-header {
+    text-align: center;
+    margin-bottom: 32px;
+  }
+
+}
+
+/* =========================================
+Salary Unit
+========================================= */
+#salary-unit .salary-unit-content {
+  order: 2;
+}
+
+.salary-unit-card {
+  display: grid;
+  grid-template-columns:1fr 1fr;
+  gap: 60px;
+  align-items: center;
+
+}
+
+.salary-unit-content h2 {
+  font-size: 42px;
+  line-height: 1.4;
+  margin: 20px 0;
+}
+
+.salary-unit-content p {
+  line-height: 2;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.salary-unit-content ul {
+  color:#555;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px 30px;
+  list-style: none;
+  padding: 0;
+  margin-top: 30px;
+}
+
+.salary-unit-content li::before {
+  content: "■";
+  color: #6a5cff;
+  margin-right: 10px;
+}
+
+.salary-unit-image img {
+  width: 100%;
+  display: block;
+  border-radius: 24px;
+  object-fit: cover;
+}
+
+/* =========================================
+Salary Stats
+========================================= */
+.salary-stats {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.salary-stat-card {
+  position: relative;
+  background: #fff;
+  border-radius: 24px;
+  padding: 32px;
+  text-align: center;
+  border: 1.5px solid #d8d8d8;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .10);
+}
+
+.salary-stat-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  border: 2px solid rgba(0, 0, 0, .05);
+  pointer-events: none;
+}
+
+.salary-stat-card span {
+  display: block;
+  font-size: 42px;
+  font-weight: 700;
+  color: #6a5cff;
+  line-height: 1;
+}
+
+.salary-stat-card p {
+  margin-top: 16px;
+  color: #666;
+}
+
+
+/* =========================================
+Simulator
+========================================= */
+
+.salary-header h5 {
+  line-height: 2;
+}
+
+.salary-simulator {
+  text-align: center;
+}
+
+/* ---------- Tabs ---------- */
+
+.salary-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 30px 0 24px;
+}
+
+.tab-btn {
+  border: none;
+  padding: 14px 32px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .06);
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.tab-btn:hover {
+  transform: translateY(-2px);
+}
+
+.tab-btn.active {
+  background: #6a5cff;
+  color: #fff;
+}
+
+/* ---------- Panel ---------- */
+
+.salary-panel {
+  display: none;
+}
+
+.salary-panel.active {
+  display: block;
+}
+
+/* ---------- Simulator Card ---------- */
+
+.salary-simulator-card {
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 24px;
+  border: 1.5px solid #d8d8d8;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .10);
+  padding: 40px;
+}
+
+.sim-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+#priceDisplay,
+#managerPriceDisplay {
+  font-size: 36px;
+  font-weight: 700;
+  color: #6a5cff;
+  line-height: 1;
+}
+
+#unitPrice,
+#managerUnitPrice {
+  width: 100%;
+}
+
+.sim-results {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.sim-result-card {
+  background: #fff;
+  border-radius: 24px;
+  border: 1.5px solid #d8d8d8;
+  padding: 28px;
+  text-align: center;
+}
+
+.sim-result-card small {
+  display: block;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.sim-result-card strong {
+  display: block;
+  font-size: 28px;
+  font-weight: 700;
+  color: #6a5cff;
+  line-height: 1.2;
+}
+
+/* =========================================
+Responsive
+========================================= */
+
+@media (max-width:768px) {
+
+  .salary-hero-card {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .salary-hero-content h2 {
+    font-size: 32px;
+  }
+
+  .salary-hero-content ul {
+    grid-template-columns: 1fr;
+    gap: 5px 30px;
+    margin-top: 0px;
+  }
+
+    .salary-unit-card {
+    grid-template-columns: 1fr;
+    gap: 0px;
+  }
+
+  .salary-unit-content h2 {
+    font-size: 32px;
+  }
+
+  .salary-unit-content ul {
+    grid-template-columns: 1fr;
+    gap: 5px 30px;
+    margin-top: 0px;
+  }
+
+  .salary-stats {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .salary-stat-card {
+    padding: 24px 16px;
+  }
+
+  .salary-stat-card span {
+    font-size: 32px;
+  }
+
+  .salary-tabs {
+    flex-direction: column;
+  }
+
+  .tab-btn {
+    width: 100%;
+  }
+
+  .sim-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .sim-results {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .sim-result-card {
+    padding: 20px 14px;
+  }
+
+  .sim-result-card strong {
+    font-size: 22px;
+  }
+
+}
+
+/* =========================================
+Salary Case
+========================================= */
+
+.salary-case-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.salary-case-card {
+  background: #fff;
+  border-radius: 24px;
+  padding: 32px;
+  border: 1.5px solid #d8d8d8;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .10);
+  text-align: center;
+}
+
+.case-job {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.case-salary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.case-salary small {
+  display: block;
+  margin-bottom: 8px;
+  color: #666;
+}
+
+.case-salary strong {
+  font-size: 28px;
+  color: #222;
+}
+
+.arrow {
+  color: #6a5cff;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.case-up {
+  margin-top: 24px;
+  font-size: 36px;
+  font-weight: 700;
+  color: #6a5cff;
+}
+
+
+@media (max-width:768px) {
+
+  .salary-case-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .case-up {
+    font-size: 30px;
+  }
+
+}
+
+
+/* =========================================
+Salary Entry
+========================================= */
+.salary-entry-box {
+  box-sizing: border-box;
+  margin: 0 auto;
+  text-align: center;
+  max-width: 800px;
+
+  background: linear-gradient(135deg,
+     #ffefde,
+      #fdfff7);
+
+  border-radius: 32px;
+  padding: 80px 40px;
+}
+
+.salary-entry-box h2 {
+  font-size: 58px;
+  line-height: 1.5;
+  margin: 20px 0 40px;
+}
+
+#salary-entry .common-buttons {
+  justify-content: right;
+}
+
+#salary-entry .line-buttons {
+  margin-top: 20px;
+  justify-content: right;
+}
+
+.salary-header {
+  margin-bottom: 30px;
+}
+
+/* =========================================
+Responsive
+========================================= */
+
+@media (max-width:768px) {
+
+  .salary-entry-box {
+    padding: 60px 24px;
+  }
+
+  #salary-entry {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #salary-entry .salary-header {
+    margin-bottom: 30px;
+  }
+
+  .salary-entry-box {
+    padding: 50px 24px;
+  }
+
+  .salary-entry-box h2 {
+    font-size: 28px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+  }
+
+  #salary-entry .common-buttons {
+    justify-content: center;
+  }
+
+  #salary-entry .btn {
+    width: 100%;
+    max-width: 320px;
+  }
+
+}
