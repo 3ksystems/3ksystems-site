@@ -101,6 +101,11 @@
   gap: 24px;
 }
 
+.news-body .common-buttons{
+  justify-content:flex-end;
+  margin-top:40px;
+}
+
 /* ============================
    SP
 ============================ */
