@@ -82,6 +82,10 @@
   background: #dff7ef;
 }
 
+.news-item .category.blog {
+  background: #f7efdf;
+}
+
 .news-item .title {
   flex: 1;
 }
